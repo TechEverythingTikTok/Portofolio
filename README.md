@@ -7,3 +7,11 @@ This is my portofolio. Here's a roadmap:
 - OSDev: Operating system development projects
 - Roblox: Roblox specific projects
 - Graveyard.md: Two photos that just insight the graveyard of projects I have
+
+Contact methods:
+
+Roblox: @Alexandru2201913
+Roblox: @itsalexwastaken
+TikTok: @.techeverything
+Discord: itsaxgam
+e-mail: techeverythingtt@gmail.com

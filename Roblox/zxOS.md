@@ -2,8 +2,8 @@
 
 A virtual Operating System, with a basic file system, process manager, an installer and CLI functionality
 
-[Place](https://www.roblox.com/games/132054963778746/zxOS) <br>
-[Source Code](https://github.com/TechEverythingTikTok/zxOS)
+- [Place](https://www.roblox.com/games/132054963778746/zxOS)
+- [Source Code](https://github.com/TechEverythingTikTok/zxOS)
 
 ---
 

@@ -10,8 +10,8 @@ This is my portofolio. Here's a roadmap:
 
 Contact methods:
 
-Roblox: @Alexandru2201913
-Roblox: @itsalexwastaken
-TikTok: @.techeverything
-Discord: itsaxgam
-e-mail: techeverythingtt@gmail.com
+Roblox: @Alexandru2201913 <br>
+Roblox: @itsalexwastaken <br>
+TikTok: @.techeverything <br>
+Discord: itsaxgam <br>
+e-mail: techeverythingtt@gmail.com <br>

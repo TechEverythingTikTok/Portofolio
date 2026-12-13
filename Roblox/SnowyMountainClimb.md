@@ -1,6 +1,6 @@
 # Snowy Mountain Climb
 
-I am the scripter, UI designer, modeler, builder and the owner of Snowy Mountain Climb, a full game (that flopped) with a full progression loop, simple driving system, etc.
+I am the scripter, UI designer, modeler, builder and the owner of Snowy Mountain Climb, a full game (that flopped) with a full progression loop, simple driving system, etc. Contact me if you want to see parts of the code of this project (I don't feel like pushing it to GitHub)
 
 - [Place](https://www.roblox.com/games/89926577348690/Snowy-Mountain-Climb)
 

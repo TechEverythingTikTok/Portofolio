@@ -9,5 +9,5 @@ The successor of zxOS_v2; this one is made for 64-bit long mode. Sets up paging 
 
 ---
 
-![cOS_img1](../assets/Screenshot_20261213_205925.png)
-![cOS_img2](../assets/Screenshot_20261213_210120.png)
+![cOS_img1](../assets/Screenshot_20261213_205925.png) <br>
+![cOS_img2](../assets/Screenshot_20261213_210120.png) <br>

@@ -6,8 +6,8 @@ Same name as the Roblox OS, zxOS, but this time it is a real, x86 OS running in 
 
 ---
 
-![zxOSv2_img1](../assets/Screenshot_20261213_205050.png)
-![zxOSv2_img2](../assets/Screenshot_20261213_205106.png)
-![zxOSv2_img3](../assets/Screenshot_20261213_205120.png)
-![zxOSv2_img4](../assets/Screenshot_20261213_205132.png)
-![zxOSv2_img5](../assets/Screenshot_20261213_205153.png)
+![zxOSv2_img1](../assets/Screenshot_20261213_205050.png) <br>
+![zxOSv2_img2](../assets/Screenshot_20261213_205106.png) <br>
+![zxOSv2_img3](../assets/Screenshot_20261213_205120.png) <br>
+![zxOSv2_img4](../assets/Screenshot_20261213_205132.png) <br>
+![zxOSv2_img5](../assets/Screenshot_20261213_205153.png) <br>

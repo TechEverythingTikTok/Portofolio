@@ -2,7 +2,7 @@
 
 The successor of zxOS, **much** more complete. It still works on a file system + process manager, but now also has: syscalls, mature userspace libraries (in `root/lib`), a full GUI architecture (VGA, AGO, WM, GM), and much more
 
-- [Place]
+- [Place](https://www.roblox.com/games/92094594382984/krOS)
 
 ---
 
